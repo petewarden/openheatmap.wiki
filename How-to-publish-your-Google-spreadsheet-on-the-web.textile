@@ -2,19 +2,22 @@ Before OpenHeatMap can create a map from the data in your Google Docs spreadshee
 
 Here's the steps to publishing your spreadsheet on the web:
 
-<br><br><br>
+<br><br>
 
-1- Select "Publish as Web Page" from the "Share" menu at the top right of your spreadsheet:
+1- <b>Select "Publish as Web Page" from the "Share" menu at the top right of your spreadsheet:</b>
+<br>
 <image src="http://static.openheatmap.com/images/googlescreenshot1.png"/>
 
-<br><br><br>
+<br><br>
 
-2- Choose "Start publishing" from the dialog:
+2- <b>Choose "Start publishing" from the dialog:</b>
+<br>
 <image src="http://static.openheatmap.com/images/googlescreenshot3.png"/>
 
-<br><br><br>
+<br><br>
 
-3- Copy the URL, ready to paste into OpenHeatMap's <a href="http://www.openheatmap.com/uploadgoogle.html">upload page</a>:
+3- <b>Copy the URL, ready to paste into OpenHeatMap's <a href="http://www.openheatmap.com/uploadgoogle.html">upload page</a></b>:
+<br>
 <image src="http://static.openheatmap.com/images/googlescreenshot2.png"/>
 
-<br><br><br>
+<br><br>
