@@ -36,13 +36,15 @@ returns [{id: , nds: [], tags: {} }, ...]
 Returns a list of the ways that this point lies within. For closed polygons (where the last node is the same as the first, and drawn as a filled area) this accomplished with a simple intersection test. For unclosed polygons (where the last node is not the first, and drawn as a series of connected lines) the test is done against a thick line, with the thickness controlled by the line_thickness property of the way. The format of each way in the list is the same as for getWayForWayId()
 
 
-loadValuesFromCSVString 
+h3. loadValuesFromCSVString(csvString)
 
+Use this function to load in values to display on the map from a string containing a header row of labels separated by commas, followed by a newline, then a series of rows specifying values for each label with each value separated by commas and each row separated from the next by a newline. The labels should include a location header (see "What kind of locations does OpenHeatMap understand?":http://openheatmap.com/locationhelp.php ) and possibly a value and other columns.
 
-loadValuesFromFile
+h3. loadValuesFromFile(url)
 
+This function is identical to loadValuesFromCSVString() except that it loads the values from the network resource specified by the input URL rather than directly from a string containing the data.
 
-loadWaysFromFile
+h3. loadWaysFromFile(url)
 
 
 removeAllInlays
