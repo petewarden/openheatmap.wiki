@@ -4,9 +4,9 @@
 <a href="#can_i_use">Can I use one of these maps on my site?</a>
 <a href="#can_i_customize">Can I customize its behavior?</a>
 <a href="#how_is_it_licensed">How is it licensed?</a>
-<a name="#what_technology">What technology does it use?</a>
-<a name="#why_not_svg">Why aren't you using SVG/Canvas?</a>
-<a name="#why_not_server">Why are you rendering on the client?</a>
+<a href="#what_technology">What technology does it use?</a>
+<a href="#why_not_svg">Why aren't you using SVG/Canvas?</a>
+<a href="#why_not_server">Why are you rendering on the client?</a>
 
 h3. <a name="what_is_openheatmap"></a>What is OpenHeatMap?
 
