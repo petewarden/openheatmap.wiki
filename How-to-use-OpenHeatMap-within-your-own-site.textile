@@ -35,4 +35,4 @@ Because the rendering code is held on the openheatmap.com server, you will need 
 &lt;allow-access-from domain="static.openheatmap.com.s3.amazonaws.com" /&gt;
 &lt;/cross-domain-policy&gt;</i></b>
 
-As an alternative, you can copy the "http://static.openheatmap.com/openheatmap.swf":http://static.openheatmap.com/openheatmap.swf file over to your local server, and supply your local URL as the optional fourth argument to <i><b>insertOpenHeatMapInto()</b></i>
+As an alternative, you can copy the "http://static.openheatmap.com/openheatmap.swf":http://static.openheatmap.com/openheatmap.swf file over to your local server, and supply your local URL as the optional fourth argument to <i><b>insertOpenHeatMapInto()</b></i>. If you take that route you won't get automatically get updates and bug fixes to the rendering component, and you may want to copy over the openheatmap.js file also to ensure everything you need is local.
