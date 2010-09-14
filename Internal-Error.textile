@@ -1,0 +1,1 @@
+It looks like you've hit a bug in the OpenHeatMap code. To help us fix it, please send an email including as much detail as possible describing what you were doing to "pete@petewarden.com":mailto:pete@petewarden.com
