@@ -1,7 +1,5 @@
 h1. <img src="http://static.openheatmap.com/images/logo.png"/> <a href="http://openheatmap.com">OpenHeatMap</a>
 
-h2. OpenHeatMap Documentation
-
 h3. How to:
 
 [[How to save your Excel spreadsheet in the right format]]
