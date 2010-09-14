@@ -1,2 +1,1 @@
-
-.h1 What is OpenHeatMap?
+h3. What is OpenHeatMap?
