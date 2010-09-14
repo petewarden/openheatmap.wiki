@@ -1,7 +1,7 @@
 These are the functions you can call on an OpenHeatMap object from Javascript within a page. The object itself should be retrieved by calling getOpenHeatMap() from the supplied openheatmap.js script.
 
-h3. addInlay
-
+h3. addInlay(leftX, topY, rightX, bottomY, topLat, leftLon, bottomLat, rightLon)
+This
 
 getLatLonViewingArea
 
