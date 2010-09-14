@@ -2,7 +2,7 @@ h2. OpenHeat Map Documentation
 
 h3. How to:
 
-[[How to save an Excel spreadsheet in the right format]]
+[[How to save your Excel spreadsheet in the right format]]
 [[How to upload your data to OpenHeatMap]]
 
 h3. Reference:
