@@ -1,18 +1,13 @@
 The OpenHeatMap component is designed to be easily be reused by web developers who want to display map data within their own sites. Here's what the code to embed your own heatmap looks like:
 
-<i>$(document).ready(function()
-{
-    var mapWidth = 800;
-    var mapHeight = 600;
-
-    insertOpenHeatMapInto('#openheatmap_container', mapWidth, mapHeight);
+<i>$(document).ready(function() {
+&nbsp;&nbsp;var mapWidth = 800;
+&nbsp;&nbsp;var mapHeight = 600; 
+&nbsp;&nbsp;insertOpenHeatMapInto('#openheatmap_container', mapWidth, mapHeight);
 });
 
-function onMapCreated()
-{
-    var map = getOpenHeatMap();
-
-    map.loadWaysFromFile('http://static.openheatmap.com/world_countries.osm');
-    map.loadValuesFromFile('hello_data.csv');
-}
-</i>
+function onMapCreated() {
+&nbsp;&nbsp;var map = getOpenHeatMap();
+&nbsp;&nbsp;map.loadWaysFromFile('http://static.openheatmap.com/world_countries.osm');
+&nbsp;&nbsp;map.loadValuesFromFile('hello_data.csv');
+}</i>
