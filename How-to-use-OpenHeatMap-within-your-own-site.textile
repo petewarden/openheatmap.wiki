@@ -19,3 +19,18 @@ AFG,10
 AUS,20
 CAN,30
 USA,40</b></i>
+
+You can see a minimal but complete example at "http://openheatmap.com/examples/hello_world/":http://openheatmap.com/examples/hello_world/
+
+It depends on "Jquery":http://jquery.com/ and you'll need to also include the OpenHeatMap script from "http://static.openheatmap.com/openheatmap.js":http://static.openheatmap.com/openheatmap.js
+
+There are more advanced examples at "http://openheatmap.com/examples/us_unemployment_county/":http://openheatmap.com/examples/us_unemployment_county/ and "http://openheatmap.com/examples/world_bank_data/":http://openheatmap.com/examples/world_bank_data/
+
+Because the rendering code is held on the openheatmap.com server, you will need to grant cross-domain access if you want to allow it to read the CSV files from your own server. Here's the contents of a crossdomain.xml file to enable that, you'll need to save it in the root folder of your webserver:
+
+<?xml version="1.0"?>
+<!DOCTYPE cross-domain-policy SYSTEM "http://www.macromedia.com/xml/dtds/cross-domain-policy.dtd">
+<cross-domain-policy>
+<allow-access-from domain="static.openheatmap.com" />
+<allow-access-from domain="static.openheatmap.com.s3.amazonaws.com" />
+</cross-domain-policy>
