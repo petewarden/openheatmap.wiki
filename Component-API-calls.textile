@@ -30,7 +30,10 @@ returns {id: , nds: [], tags: {} }
 Given the identifier of a way, this will return the full information for that way. This closely follows the OpenStreetMap XML format, with the nds array specifying nodes within the main list, and tags containing the key/value pairs holding information about the way. This can be useful if you want to pull common tags like 'name' for a node that the user is mousing over.
 
 
-getWaysContainingLatLon 
+h3. getWaysContainingLatLon(latitude, longitude)
+returns [{id: , nds: [], tags: {} }, ...]
+
+Returns a list of the ways that this point lies within. For closed polygons (where the last node is the same as the first, and drawn as a filled area) this accomplished with a simple intersection test. For unclosed polygons (where the last node is not the first, and drawn as a series of connected lines) the test is done against a thick line, with the thickness controlled by the line_thickness property of the way. The format of each way in the list is the same as for getWayForWayId()
 
 
 loadValuesFromCSVString 
