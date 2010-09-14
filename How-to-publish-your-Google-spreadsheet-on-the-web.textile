@@ -1,1 +1,12 @@
-Before OpenHeatMap can create a map from the data in your Google Docs spreadsheet, you need to give the service permission to access the information. For maps you want to be available publicly, you do this by publishing the spreadsheet on the web and then giving OpenHeatMap the URL to load it from.
+Before OpenHeatMap can create a map from the data in your Google Docs spreadsheet, you need to give the service permission to access the information. For maps you want to be available publicly, you do this by publishing the spreadsheet on the web and giving OpenHeatMap the URL.
+
+Here's the steps to publishing your spreadsheet on the web:
+
+1- Select "Publish as Web Page" from the "Share" menu at the top right of your spreadsheet:
+<image src="http://static.openheatmap.com/images/googlescreenshot1.png"/>
+
+2- Choose "Start publishing" from the dialog:
+<image src="http://static.openheatmap.com/images/googlescreenshot3.png"/>
+
+3- Copy the URL, ready to paste into OpenHeatMap's <a href="http://www.openheatmap.com/uploadgoogle.html">upload page</a>:
+<image src="http://static.openheatmap.com/images/googlescreenshot2.png"/>
