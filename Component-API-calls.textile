@@ -74,22 +74,27 @@ Defines the area of the map that will be initially shown within the component. T
 
 h3. setOceanColor(color)
 
+Sets the background color of the map, used for any areas not covered by way polygons. This is specified as a *number*, not the usual html string, eg it's 0xffffff *not* #ffffff. Yes, this is inconsistent, I'll update it to accept strings in a future release whilst keeping compatibility with the current behavior.
 
+h3. setPixelsPerDegreeLatitude(pixelsPerDegree)
 
+Sets the scale factor for the map. See <a href="#getPixelsPerDegree">getPixelsPerDegree()</a> for an explanation of the units.
 
-setPixelsPerDegreeLatitude
+h3. setSetting(key, value)
 
+Call this to control the behavior of the map through configurable settings. For a complete list of the names and possible values of these settings see the "Map settings reference":http://openheatmap.com/settingshelp.php
 
-setSetting
+h3. setSize(width, height)
 
+Controls the dimensions of the map. 
 
-setSize
+h3. setWayDefault(key, value)
 
+This defines what values are used for keys that are unset in a particular way. The most common example is 'color'; if an area doesn't have a value associated with it then the default value for the key 'color' will be used instead. You can call this function to change what that default is for various values. Here's the current ones that are meaningful:
+color - defaults to 0x000000
+alpha - defaults to 1.0
+line_thickness - defaults to 0 (*hair-line thickness*)
 
-setWayDefault
+h3. translateMapByScreenPixels(x, y)
 
-
-translateMapByScreenPixels
-
-
-zoomMapByFactorAroundPoint
+Moves the viewing area of the map. The translation amount is specified in pixels at the current viewing scale.
