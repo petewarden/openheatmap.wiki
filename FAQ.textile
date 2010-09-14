@@ -62,3 +62,6 @@ h3. <a name="how_to_animate"></a>How do I create an animated map?
 
 If you name a column in your spreadsheet 'time', OpenHeatMap will use that to build an animation. For example:
 <img src="http://static.openheatmap.com/images/excelscreenshot0.png">
+This will create an animation containing two frames, 2008 and 2009, since those are the values in the time column. Every unique value in the time column will create a new frame, and will only display the values from the spreadsheet that are tagged with that time.
+
+The time column can contain any string of characters, but will be arranged in dictionary order, so "August 2009" will actually appear *before* "July 2009". To work around this, you should specify dates as "year number"-"month number"-"day number", eg 2010-3-18. This will ensure that the frames appear in the correct order. I'm aware this is a bit clunky, and is high on my list to improve.
