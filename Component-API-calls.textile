@@ -58,19 +58,23 @@ Deletes all the current polygons and lines from the map. You'll usually call thi
 
 h3. setColorGradient(gradient: [])
 
-Sets the color scale used to display the values on the map. It's specified as a variable length array of color strings, eg setColorGradient(['#000000', '#FFFFFF']); will create a black-to-white gradient.
+Sets the color scale used to display the values on the map. It's specified as a variable length array of color strings, eg setColorGradient(['#000000', '#FFFFFF']); will create a black-to-white gradient. To control 
 
 h3. setEventHandler(eventName, functionName)
 
-Tells the component to call the user-supplied function whenever the specified event occurs. For a full description of the possible events see [[Events list]]
+Tells the component to call the user-supplied function whenever the specified event occurs. The second argument should be a *string* not a direct reference to a function. For a full description of the possible events see [[Events list]]. For example, you could call setEventHandler('onerror', 'myOnErrorFunction');
 
-setGradientValueRange
+h3. setGradientValueRange(minimum, maximum)
+
+Normally the color to use for an area is worked out by stretching the gradient colors between the maximum and minimum values in the input data. Sometimes you'll want to ignore a few very high or low values, so this function lets you override the automatic range and specify a smaller one to display. For example, if you want to concentrate on the range 0 to 20 in your values, you'd call setGradientValueRange(0, 20)
+
+h3. setLatLonViewingArea(topLat, leftLon, bottomLat, rightLon)
+
+Defines the area of the map that will be initially shown within the component. The aspect ratio of this display is unconstrained, so you can end up with visibly distorted maps if you stretch the horizontal or vertical values too much. 
+
+h3. setOceanColor(color)
 
 
-setLatLonViewingArea
-
-
-setOceanColor
 
 
 setPixelsPerDegreeLatitude
