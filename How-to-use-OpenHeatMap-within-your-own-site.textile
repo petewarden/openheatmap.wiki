@@ -28,9 +28,11 @@ There are more advanced examples at "http://openheatmap.com/examples/us_unemploy
 
 Because the rendering code is held on the openheatmap.com server, you will need to grant cross-domain access if you want to allow it to read the CSV files from your own server. Here's the contents of a crossdomain.xml file to enable that, you'll need to save it in the root folder of your webserver:
 
-&lt;?xml version="1.0"?&gt;
+<i><b>&lt;?xml version="1.0"?&gt;
 &lt;!DOCTYPE cross-domain-policy SYSTEM "http://www.macromedia.com/xml/dtds/cross-domain-policy.dtd"&gt;
 &lt;cross-domain-policy&gt;
 &lt;allow-access-from domain="static.openheatmap.com" /&gt;
 &lt;allow-access-from domain="static.openheatmap.com.s3.amazonaws.com" /&gt;
-&lt;/cross-domain-policy&gt;
+&lt;/cross-domain-policy&gt;</i></b>
+
+As an alternative, you can copy the "http://static.openheatmap.com/openheatmap.swf":http://static.openheatmap.com/openheatmap.swf file over to your local server, and supply your local URL as the optional fourth argument to <i><b>insertOpenHeatMapInto()</b></i>
