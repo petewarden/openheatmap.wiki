@@ -10,6 +10,8 @@
 <a href="#why_twitter_oauth">Why does the example need authorization for Twitter? You can download my followers without authorization.</a>
 <a href="#how_to_animate">How do I create an animated map?</a>
 <a href="#how_color_key">How do the color key settings work?</a>
+<a href="#how_flashblock">How can I get OpenHeatMap working with Flashblock?</a>
+
 
 h3. <a name="what_is_openheatmap"></a>What is OpenHeatMap?
 
@@ -77,3 +79,9 @@ The two numbers below the gradient boxes let you control which colors are chosen
 The second number is the ending threshold, and marks the upper limit above which all values will be drawn as the ending color of the gradient. With the same white-to-black gradient and an ending threshold of 20, all rows with values more than 20 would be drawn as black.
 
 These starting and ending threshold define the range of values you can actually see in your map. Using the previous settings, all the rows with values between 10 and 20 would show up as different shades of gray. OpenHeatMap will choose a default range that most of your values will fall into, but if you want to highlight certain aspects of your data it can be helpful to edit these defaults. For example if you had unemployment data and wanted to focus on very high unemployment areas, you could set the starting threshold to 20 and the end to 40 to show the worst-hit locations.
+
+h3. <a name="how_flashblock"></a>How can I get OpenHeatMap working with Flashblock?
+
+If you're running on Safari or Chrome you can use the HTML5/Canvas version of the renderer instead of Flash, by appending '&prefer=canvas' to the end of most of the URLs, or it will automatically fall back to Canvas if Flash is not installed. Unfortunately there's "a bug with Firefox when loading large XML files through JQuery":https://bugzilla.mozilla.org/show_bug.cgi?id=579656 that prevents a lot of maps rendering in Mozilla-based browsers.
+
+If you want to whitelist just the domains that OpenHeatMap runs Flash from in your blocking add-in, you should be able to add openheatmap.com and static.openheatmap.com.s3.amazonaws.com
