@@ -7,6 +7,7 @@
 <a href="#what_technology">What technology does it use?</a>
 <a href="#why_not_svg">Why aren't you using SVG/Canvas?</a>
 <a href="#why_not_server">Why are you rendering on the client?</a>
+<a href="#why_not_choropleth">Why call it OpenHeatMap when it generates choropleths?</a>
 
 h3. <a name="what_is_openheatmap"></a>What is OpenHeatMap?
 
@@ -43,3 +44,11 @@ I'm exploring using Canvas for browsers that support it, but I've used Flash suc
 h3. <a name="why_not_server"></a>Why are you rendering on the client?
 
 I started with a client renderer because this makes it a lot easier to embed as a standalone component. It also places the computational burden on the user's machine, which is good for my AWS bill but can cause problems on large data sets. It does make fast interaction and animation easier to implement however.
+
+h3. <a name="why_not_choropleth"></a>Why call it OpenHeatMap when it generates choropleths?
+
+1 - It also generates the density/blob based traditional heatmaps if you supply it with data that resolves into latitude/longitude point positions rather than the names of areas like counties, zip codes or countries. I need to get a good example created to demonstrate that, but for now here's a small one showing Texas WWII military sites: "http://openheatmap.com/view.html?map=UnbibulousSquarroseForepromised":http://openheatmap.com/view.html?map=UnbibulousSquarroseForepromised
+
+2 - It rhymes with OpenStreetMap
+
+3 - I can never remember how to spell choropleth
