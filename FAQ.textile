@@ -3,6 +3,10 @@
 <a href="#how_is_it_related_to_openstreetmap">How is it related to  OpenStreetMap?</a>
 <a href="#can_i_use">Can I use one of these maps on my site?</a>
 <a href="#can_i_customize">Can I customize its behavior?</a>
+<a href="#how_is_it_licensed">How is it licensed?</a>
+<a name="#what_technology">What technology does it use?</a>
+<a name="#why_not_svg">Why aren't you using SVG/Canvas?</a>
+<a name="#why_not_server">Why are you rendering on the client?</a>
 
 h3. <a name="what_is_openheatmap"></a>What is OpenHeatMap?
 
@@ -23,3 +27,19 @@ Sure! Here's [[How to use OpenHeatmap within your own site]]. It's all open-sour
 h3. <a name="can_i_customize"></a>Can I customize its behavior?
 
 Everything but the core rendering is designed to be controlled by Javascript within the hosting page. You can get a list of the event hooks and callable functions at the [[Component API calls]] page
+
+h3. <a name="how_is_it_licensed"></a>How is it licensed?
+
+The code is all licensed under the Gnu Public License version 3, as is the US map data. The world map data is derived from "http://www.gadm.org/":http://www.gadm.org/ and is available under a non-commercial use license.
+
+h3. <a name="what_technology"></a>What technology does it use?
+
+The website backend and map processing tools are built using PHP. The overall control of the component is handled through Javascript, and the core rendering component is a Flash SWF file written in Flex.
+
+h3. <a name="why_not_svg"></a>Why aren't you using SVG/Canvas?
+
+I'm exploring using Canvas for browsers that support it, but I've used Flash successfully in similar projects, so I wanted to stick with the technology I knew best for the first implementation. Actionscript is a dialect of Javascript, so in theory the rendering code should be straightforward to port over, and I'll need to investigate what other features might require.
+
+h3. <a name="why_not_server"></a>Why are you rendering on the client?
+
+I started with a client renderer because this makes it a lot easier to embed as a standalone component. It also places the computational burden on the user's machine, which is good for my AWS bill but can cause problems on large data sets. It does make fast interaction and animation easier to implement however.
