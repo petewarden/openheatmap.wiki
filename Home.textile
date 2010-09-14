@@ -1,1 +1,3 @@
-Welcome to the openpetemap wiki!
+h2. OpenHeat Map Documentation
+
+[[How to save an Excel spreadsheet in the right format]]
