@@ -8,7 +8,7 @@ It was started by "Pete Warden":http://petewarden.typepad.com/ in March 2010 as 
 
 h3. What does it have to do with OpenStreetMap?
 
-It was born after a drunken conversation with Steve Coast, and it reuses the OSM XML file format for its map data, but it doesn't share any code or data with the project. It's a separate effort because it has different goals and requirements. The most basic reason I can't use OSM data as the basis for my maps is that they're not closed polygons, they're collections of lines. This is perfect for drawing road maps and other descriptions of the geography, but it doesn't make it easy to fill large areas with color.
+It was born from a drunken conversation with "Steve Coast":http://www.stevecoast.com/, and it reuses the OSM XML file format for its map data, but it doesn't share any code or data with the project. It's a separate effort because it has different goals and requirements. The most basic reason I can't use OSM data as the basis for my maps is that they're not closed polygons, they're collections of lines. This is perfect for drawing road maps and other descriptions of the geography, but it doesn't make it easy to fill large areas with color.
 
 h3. Can I use one of these maps on my site?
 
