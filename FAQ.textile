@@ -1,21 +1,25 @@
-<a href="#what_is_openheatmap">What is OpenHeatMap</a>
+<a href="#what_is_openheatmap">What is OpenHeatMap?</a>
+<a href="#who_is_responsible_for_it">Who is responsible for it?</a>
+<a href="#how_is_it_related_to_openstreetmap">How is it related to  OpenStreetMap?</a>
+<a href="#can_i_use">Can I use one of these maps on my site?</a>
+<a href="#can_i_customize">Can I customize its behavior?</a>
 
 <a name="what_is_openheatmap"></a>h3. What is OpenHeatMap?
 
 OpenHeatMap makes it easy for non-specialists to create maps communicating information. It transforms data from a traditional data source such as a spreadsheet into an interactive animated view of a particular area. You can then share that map online, a bit like YouTube for geographic visualizations.
 
-<a name="who_is_responsible_for_it"></a>h3. Who is responsible for it?
+h3. <a name="who_is_responsible_for_it"></a>Who is responsible for it?
 
-It was started by "Pete Warden":http://petewarden.typepad.com/ in March 2010 as a personal project.
+It was started by "Pete Warden":http://petewarden.typepad.com/ in March 2010 as a personal project. You can contact him via <a href="mailto:pete@petewarden.com">pete@petewarden.com</a>
 
-<a name="how_is_it_related_to_openstreetmap"></a>h3. How is it related to  OpenStreetMap?
+h3. <a name="how_is_it_related_to_openstreetmap"></a>How is it related to  OpenStreetMap?
 
 It was born from a drunken conversation with "Steve Coast":http://www.stevecoast.com/, and it reuses the OSM XML file format for its map data, but it doesn't share any code or data with the project. It's a separate effort because it has different goals and requirements. The most basic reason I can't use OSM data as the basis for my maps is that they're not closed polygons, they're collections of lines. This is perfect for drawing road maps and other descriptions of the geography, but it doesn't make it easy to fill large areas with color.
 
-h3. <a name="can_i_use">Can I use one of these maps on my site?</a>
+h3. <a name="can_i_use"></a>Can I use one of these maps on my site?
 
 Sure! It's all open-source and available under the GPL, so you can explore the source code and examples to understand how to integrate it with your own data sources. In a nutshell, you'll probably want to decide what area you want to display, and then create either a static or dynamically generated CSV file to produce the data. You may also need to add a crossdomain.xml file giving access to static.openheatmap.com if you use the flash component hosted here.
 
-<a name="can_i_customize">h3. Can I customize its behavior?
+h3. <a name="can_i_customize"></a>Can I customize its behavior?
 
 Everything but the core rendering is designed to be controlled by Javascript within the hosting page. You can get a list of the event hooks and callable functions at the [[Component API calls]] page
