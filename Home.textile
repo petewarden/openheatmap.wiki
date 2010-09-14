@@ -1,3 +1,6 @@
 h2. OpenHeat Map Documentation
 
+h3. How-to's
+
 [[How to save an Excel spreadsheet in the right format]]
+[[How to upload your data to OpenHeatMap]]
