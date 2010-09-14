@@ -5,9 +5,9 @@
 <a href="#can_i_customize">Can I customize its behavior?</a>
 <a href="#how_is_it_licensed">How is it licensed?</a>
 <a href="#what_technology">What technology does it use?</a>
-<a href="#why_not_svg">Why aren't you using SVG/Canvas?</a>
 <a href="#why_not_server">Why are you rendering on the client?</a>
 <a href="#why_not_choropleth">Why call it OpenHeatMap when it generates choropleths?</a>
+<a href="#why_twitter_oauth">Why does the example need authorization for Twitter? You can download my followers without authorization.</a>
 
 h3. <a name="what_is_openheatmap"></a>What is OpenHeatMap?
 
@@ -50,3 +50,10 @@ h3. <a name="why_not_choropleth"></a>Why call it OpenHeatMap when it generates c
 2 - It rhymes with OpenStreetMap
 
 3 - I can never remember how to spell cloro... churo... that word
+
+h3. <a name="why_twitter_oauth"></a>Why does the example need authorization for Twitter? You can download my followers without authorization.
+
+It is possible to make API calls without authorization, but by default the limit is 150 per hour:
+"http://apiwiki.twitter.com/Rate-limiting":http://apiwiki.twitter.com/Rate-limiting
+
+I can get IP addresses white-listed to bump that up to 20,000 per hour, but since I'm running a cluster of servers behind a load balancer, and the IP white-listing process can take several days, that isn't very practical when I need to start up new servers on short notice.
