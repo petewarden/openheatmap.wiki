@@ -5,8 +5,14 @@ Here's the steps to publishing your spreadsheet on the web:
 1- Select "Publish as Web Page" from the "Share" menu at the top right of your spreadsheet:
 <image src="http://static.openheatmap.com/images/googlescreenshot1.png"/>
 
+<br><br><br>
+
 2- Choose "Start publishing" from the dialog:
 <image src="http://static.openheatmap.com/images/googlescreenshot3.png"/>
 
+<br><br><br>
+
 3- Copy the URL, ready to paste into OpenHeatMap's <a href="http://www.openheatmap.com/uploadgoogle.html">upload page</a>:
 <image src="http://static.openheatmap.com/images/googlescreenshot2.png"/>
+
+<br><br><br>
