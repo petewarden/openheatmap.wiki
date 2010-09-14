@@ -8,6 +8,7 @@
 <a href="#why_not_server">Why are you rendering on the client?</a>
 <a href="#why_not_choropleth">Why call it OpenHeatMap when it generates choropleths?</a>
 <a href="#why_twitter_oauth">Why does the example need authorization for Twitter? You can download my followers without authorization.</a>
+<a href="#how_to_animate">How do I create an animated map?</a>
 
 h3. <a name="what_is_openheatmap"></a>What is OpenHeatMap?
 
