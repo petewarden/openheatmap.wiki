@@ -53,7 +53,7 @@ Creates an inlay that renders an area of the map over the top of the main view. 
 
 
 h3. <a name="getAllInlays"></a>getAllInlays() 
-returns [ { left_x:, top_y:, right_x:, bottom_y, top_lat: , left_lon: , bottom_lat: , right_lon: }, ... ]
+returns [{ left_x:, top_y:, right_x:, bottom_y, top_lat: , left_lon: , bottom_lat: , right_lon: }, ...]
 
 Returns the definitions of the current inlays, with the coordinates translated to the correct position on the main map if the user has panned or zoomed the view since they were initially added. As with <a href="#addInlay">addInlay()</a>, there's a lot of potential for confusion thanks to the use of screen-space coordinates for the positioning of the inlay on the main map.
 
