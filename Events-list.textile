@@ -5,6 +5,7 @@ Every handler function must return a value indicating whether the event should c
 h3. Mouse event arguments
 
 All of the mouse events (click, doubleclick, mousedown, mouseout, mouseover, mouseup) get passed the following information in an object as their first argument:
+
 *x* - The horizontal position of the mouse cursor in pixels, relative to the left side of the map component
 *y* - The vertical position of the mouse cursor in pixels, relative to the top of the map component
 *lat* - The latitude of the map point under the mouse cursor
