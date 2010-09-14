@@ -4,7 +4,7 @@
 <a href="#can_i_use">Can I use one of these maps on my site?</a>
 <a href="#can_i_customize">Can I customize its behavior?</a>
 
-<a name="what_is_openheatmap"></a>h3. What is OpenHeatMap?
+h3. <a name="what_is_openheatmap"></a>What is OpenHeatMap?
 
 OpenHeatMap makes it easy for non-specialists to create maps communicating information. It transforms data from a traditional data source such as a spreadsheet into an interactive animated view of a particular area. You can then share that map online, a bit like YouTube for geographic visualizations.
 
