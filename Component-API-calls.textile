@@ -2,6 +2,8 @@ These are the functions you can call on an OpenHeatMap object from Javascript wi
 
 <a href="#addInlay">addInlay(leftX, topY, rightX, bottomY, topLat, leftLon, bottomLat, rightLon)</a>
 
+<a href="#getAllInlays">getAllInlays()</a> 
+
 <a href="#getLatLonViewingArea">getLatLonViewingArea()</a> 
 
 <a href="#getPixelsPerDegreeLatitude">getPixelsPerDegreeLatitude()</a>
@@ -48,6 +50,12 @@ These are the functions you can call on an OpenHeatMap object from Javascript wi
 h3. <a name="addInlay"></a>addInlay(leftX, topY, rightX, bottomY, topLat, leftLon, bottomLat, rightLon)
 
 Creates an inlay that renders an area of the map over the top of the main view. This is typically used to display places like Alaska or Hawaii on a map of the US, but is also useful for showing details like a zoomed-in view of a city center on a regional map. One pitfall to beware of is that the first four values are coordinates in screen pixels for the area where the inlay should appear in the current view, so you should only call this directly after setting the initial viewing area, before the user has had a chance to zoom and pan.
+
+
+h3. <a name="getAllInlays"></a>getAllInlays() 
+returns [ { left_x:, top_y:, right_x:, bottom_y, top_lat: , left_lon: , bottom_lat: , right_lon: }, ... ]
+
+Returns the definitions of the current inlays, with the coordinates translated to the correct position on the main map if the user has panned or zoomed the view since they were initially added. As with <a href="#addInlay">addInlay()</a>, there's a lot of potential for confusion thanks to the use of screen-space coordinates for the positioning of the inlay on the main map.
 
 
 h3. <a name="getLatLonViewingArea"></a>getLatLonViewingArea() 
