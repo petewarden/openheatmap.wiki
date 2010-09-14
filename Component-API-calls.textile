@@ -65,7 +65,7 @@ Creates a popup at the specified location on the map, containing the styled text
 
 h3. <a name="bind"></a>bind(eventName, functionName)
 
-Tells the component to call the user-supplied function whenever the specified event occurs. The second argument should be a *string* not a direct reference to a function, to keep compatibility with the Flash version of the renderer. For a full description of the possible events see [[Events list]]. For example, you could call setEventHandler('onerror', 'myOnErrorFunction');
+Tells the component to call the user-supplied function whenever the specified event occurs. The second argument should be a *string* not a direct reference to a function, to keep compatibility with the Flash version of the renderer. For a full description of the possible events see [[Events list]]. For example, you could call $.getOpenHeatMap().bind('onerror', 'myOnErrorFunction');
 
 h3. <a name="getAllInlays"></a>getAllInlays() 
 returns [{ left_x:, top_y:, right_x:, bottom_y, top_lat: , left_lon: , bottom_lat: , right_lon: }, ...]
