@@ -1,5 +1,29 @@
 These are the functions you can call on an OpenHeatMap object from Javascript within a page. The object itself should be retrieved by calling getOpenHeatMap() from the supplied openheatmap.js script.
 
+<a href="#addInlay">addInlay(leftX, topY, rightX, bottomY, topLat, leftLon, bottomLat, rightLon)</a>
+<a href="#getLatLonViewingArea">getLatLonViewingArea()</a> 
+<a href="#getPixelsPerDegreeLatitude">getPixelsPerDegreeLatitude()</a>
+<a href="#getValueForWayId">getValueForWayId(wayId)</a>
+<a href="#getValuePointsNearLatLon">getValuePointsNearLatLon(latitude, longitude, radius=0)</a>
+<a href="#getWayForWayId">getWayForWayId(wayId)</a>
+<a href="#getWaysContainingLatLon">getWaysContainingLatLon(latitude, longitude)</a>
+<a href="#loadValuesFromCSVString">loadValuesFromCSVString(csvString)</a>
+<a href="#loadValuesFromFile">loadValuesFromFile(url)</a>
+<a href="#loadWaysFromFile">loadWaysFromFile(url)</a>
+<a href="#removeAllInlays">removeAllInlays()</a>
+<a href="#removeAllWays">removeAllWays()</a>
+<a href="#setColorGradient">setColorGradient(gradient: [])</a>
+<a href="#setEventHandler">setEventHandler(eventName, functionName)</a>
+<a href="#setGradientValueRange">setGradientValueRange(minimum, maximum)</a>
+<a href="#setLatLonViewingArea">setLatLonViewingArea(topLat, leftLon, bottomLat, rightLon)</a>
+<a href="#setOceanColor">setOceanColor(color)</a>
+<a href="#setPixelsPerDegreeLatitude">setPixelsPerDegreeLatitude(pixelsPerDegree)</a>
+<a href="#setSetting">setSetting(key, value)</a>
+<a href="#setSize">setSize(width, height)</a>
+<a href="#setWayDefault">setWayDefault(key, value)</a>
+<a href="#translateMapByScreenPixels">translateMapByScreenPixels(x, y)</a>
+
+
 h3. <a name="addInlay"></a>addInlay(leftX, topY, rightX, bottomY, topLat, leftLon, bottomLat, rightLon)
 
 Creates an inlay that renders an area of the map over the top of the main view. This is typically used to display places like Alaska or Hawaii on a map of the US, but is also useful for showing details like a zoomed-in view of a city center on a regional map. One pitfall to beware of is that the first four values are coordinates in screen pixels for the area where the inlay should appear in the current view, so you should only call this directly after setting the initial viewing area, before the user has had a chance to zoom and pan.
