@@ -1,0 +1,1 @@
+This row has an empty cell for one of its columns. This isn't necessarily a fatal problem, but missing information can be a sign of something deeper wrong. It may be worth looking at that row in your spreadsheet and putting a value in the cell, even if it's just a default like zero.
