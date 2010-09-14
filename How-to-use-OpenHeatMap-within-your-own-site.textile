@@ -1,12 +1,11 @@
-The OpenHeatMap component is designed to be easily be reused by web developers who want to display map data within their own sites. Here's the code to embed and populate your own heatmap:
+OpenHeatMap is packaged as a JQuery plugin designed to be easily be reused by web developers who want to display map data within their own sites. Here's the code to embed and populate your own heatmap:
 
 <i><b>$(document).ready(function() {
-&nbsp;&nbsp;var mapWidth = 800;
-&nbsp;&nbsp;var mapHeight = 600;
 &nbsp;&nbsp;$('#openheatmap_container').insertOpenHeatMap({
-&nbsp;&nbsp;&nbsp;&nbsp;width: mapWidth, 
-&nbsp;&nbsp;&nbsp;&nbsp;height:mapHeight
-&nbsp;&nbsp;});});
+&nbsp;&nbsp;&nbsp;&nbsp;width: 800, 
+&nbsp;&nbsp;&nbsp;&nbsp;height: 600
+&nbsp;&nbsp;});
+});
 
 function onMapCreated() {
 &nbsp;&nbsp;var map = $.getOpenHeatMap();
