@@ -1,4 +1,4 @@
-h2. OpenHeat Map Documentation
+h2. OpenHeatMap Documentation
 
 h3. How to:
 
