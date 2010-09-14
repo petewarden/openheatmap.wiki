@@ -11,3 +11,11 @@ function onMapCreated() {
 &nbsp;&nbsp;map.loadWaysFromFile('http://static.openheatmap.com/world_countries.osm');
 &nbsp;&nbsp;map.loadValuesFromFile('hello_data.csv');
 }</i>
+
+That will create a map of the world inside the HTML element with the id 'openheatmap_container' inside your page, with the data inside the hello_data.csv file displayed on top of the map. Here's what that CSV file could look like:
+
+<i>country_code,value
+AFG,10
+AUS,20
+CAN,30
+USA,40</i>
