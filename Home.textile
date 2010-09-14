@@ -8,3 +8,4 @@ h3. How to:
 h3. Reference:
 
 [[What kind of locations does OpenHeatMap understand?]]
+[[What do the upload errors and warnings mean?]]
