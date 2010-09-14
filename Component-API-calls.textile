@@ -7,12 +7,17 @@ Creates an inlay that renders an area of the map over the top of the main view. 
 h3. getLatLonViewingArea() 
 returns { topLat: , leftLon: , bottomLat: , rightLon: }
 
+Returns the latitude and longitude at the corners of the current viewing area. If the user hasn't panned or zoomed, these should be identical to the values previously set with setLatLonViewingArea, otherwise they'll reflect the user's changes.
 
-getPixelsPerDegreeLatitude
+h3. getPixelsPerDegreeLatitude()
+returns Number
 
+The result of the function is the vertical scale factor of the current view. For example, if it's 4.0, then you'd need a map (4*180) or 720 pixels high to represent the full range of latitudes from Antarctica to the North Pole. Because latitudes increase as you head north, and the component uses a vertical axis where zero is at the top and larger values represent lower pixels, this is usually a negative value.
 
-getValueForWayId
+h3. getValueForWayId(wayId)
+returns Number | null
 
+If the map is displaying data specifying values for individual areas, then this function will return the value associated with a particular area. The input ID is typically received from an event callback telling you which ways the user is mousing over. If the map is animated then the value will be from the current frame being displayed. If no value is set, then null will be returned.
 
 getValuePointsNearLatLon
 
