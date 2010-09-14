@@ -20,11 +20,11 @@ AUS,20
 CAN,30
 USA,40</b></i>
 
-You can see a minimal but complete example at "http://openheatmap.com/examples/hello_world/":http://openheatmap.com/examples/hello_world/
+You can see a minimal but complete example at "http://github.com/petewarden/openheatmap/tree/master/website/examples/hello_world/":http://github.com/petewarden/openheatmap/tree/master/website/examples/hello_world//
 
 It depends on "Jquery":http://jquery.com/ and you'll need to also include the OpenHeatMap script from "http://static.openheatmap.com/openheatmap.js":http://static.openheatmap.com/openheatmap.js
 
-There are more advanced examples at "http://openheatmap.com/examples/us_unemployment_county/":http://openheatmap.com/examples/us_unemployment_county/ and "http://openheatmap.com/examples/world_bank_data/":http://openheatmap.com/examples/world_bank_data/
+There are more advanced examples at "http://github.com/petewarden/openheatmap/tree/master/website/examples/us_unemployment_county/":http://github.com/petewarden/openheatmap/tree/master/website/examples/us_unemployment_county/ and "http://github.com/petewarden/openheatmap/tree/master/website/examples/world_bank_data/":http://github.com/petewarden/openheatmap/tree/master/website/examples/world_bank_data/
 
 h3. <a name="crossdomain"></a>Cross-domain
 
