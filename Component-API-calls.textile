@@ -1,0 +1,25 @@
+These are the functions you can call on an OpenHeatMap object from Javascript within a page. The object itself should be retrieved by calling getOpenHeatMap() from the supplied openheatmap.js script.
+
+h3. addInlay
+getLatLonViewingArea
+getPixelsPerDegreeLatitude
+getValueForWayId
+getValuePointsNearLatLon
+getWayForWayId
+getWaysContainingLatLon 
+loadValuesFromCSVString 
+loadValuesFromFile
+loadWaysFromFile
+removeAllInlays
+removeAllWays
+setColorGradient
+setEventHandler
+setGradientValueRange
+setLatLonViewingArea
+setOceanColor
+setPixelsPerDegreeLatitude
+setSetting
+setSize
+setWayDefault
+translateMapByScreenPixels
+zoomMapByFactorAroundPoint
