@@ -19,7 +19,7 @@ It was started by "Pete Warden":http://petewarden.typepad.com/ in March 2010 as 
 
 h3. <a name="how_is_it_related_to_openstreetmap"></a>How is it related to  OpenStreetMap?
 
-It was born from a drunken conversation with "Steve Coast":http://www.stevecoast.com/, and it reuses the OSM XML file format for its map data, but it doesn't share any code or data with the project. It's a separate effort because it has different goals and requirements. The most basic reason I can't use OSM data as the basis for my maps is that they're not closed polygons, they're collections of lines. This is perfect for drawing road maps and other descriptions of the geography, but it doesn't make it easy to fill large areas with color.
+It was born from a drunken conversation with "Steve Coast":http://www.stevecoast.com/, and it reuses the OSM XML file format for its map data, and pulls in detailed background image tiles directly from the OSM site. It's a separate effort because it has different goals and requirements. The most basic reason I can't use OSM data as the basis for my maps is that they're not closed polygons, they're collections of lines. This is perfect for drawing road maps and other descriptions of the geography, but it doesn't make it easy to fill large areas with color.
 
 h3. <a name="can_i_use"></a>Can I use one of these maps on my site?
 
@@ -31,7 +31,7 @@ Everything but the core rendering is designed to be controlled by Javascript wit
 
 h3. <a name="how_is_it_licensed"></a>How is it licensed?
 
-The code is all licensed under the Gnu Public License version 3, as is the US map data. The world map data is derived from "http://www.gadm.org/":http://www.gadm.org/ and is available under a non-commercial use license.
+The code is all licensed under the Gnu Public License version 3, as is the US map data. The world map data is derived from "http://thematicmapping.org/downloads/world_borders.php":http://thematicmapping.org/downloads/world_borders.php under a Creative Commons Attribution/Share Alike license.
 
 h3. <a name="what_technology"></a>What technology does it use?
 
@@ -47,7 +47,7 @@ I started with a client renderer because this makes it a lot easier to embed as 
 
 h3. <a name="why_not_choropleth"></a>Why call it OpenHeatMap when it generates choropleths?
 
-1 - It also generates the density/blob based traditional heatmaps if you supply it with data that resolves into latitude/longitude point positions rather than the names of areas like counties, zip codes or countries. I need to get a good example created to demonstrate that, but for now here's a small one showing Texas WWII military sites: "http://openheatmap.com/view.html?map=UnbibulousSquarroseForepromised":http://openheatmap.com/view.html?map=UnbibulousSquarroseForepromised
+1 - It also generates the density/blob based traditional heatmaps if you supply it with data that resolves into latitude/longitude point positions rather than the names of areas like counties, zip codes or countries. Here's an example showing Boulder real estate prices by neighborhood: "http://openheatmap.com/view.html?map=LithophotogravureAndrogametophoreChurchianity":http://openheatmap.com/view.html?map=LithophotogravureAndrogametophoreChurchianity
 
 2 - It rhymes with OpenStreetMap
 
