@@ -13,3 +13,7 @@ It was born from a drunken conversation with "Steve Coast":http://www.stevecoast
 h3. Can I use one of these maps on my site?
 
 Sure! It's all open-source and available under the GPL, so you can explore the source code and examples to understand how to integrate it with your own data sources. In a nutshell, you'll probably want to decide what area you want to display, and then create either a static or dynamically generated CSV file to produce the data. You may also need to add a crossdomain.xml file giving access to static.openheatmap.com if you use the flash component hosted here.
+
+h3. Can I customize its behavior?
+
+Everything but the core rendering is designed to be controlled by Javascript within the hosting page. You can get a list of the event hooks and callable functions at the [[Component API calls]] page
