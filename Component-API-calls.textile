@@ -19,10 +19,15 @@ returns Number | null
 
 If the map is displaying data specifying values for individual areas, then this function will return the value associated with a particular area. The input ID is typically received from an event callback telling you which ways the user is mousing over. If the map is animated then the value will be from the current frame being displayed. If no value is set, then null will be returned.
 
-getValuePointsNearLatLon
+h3. getValuePointsNearLatLon(latitude, longitude, radius=0)
+returns [{value: }, ...]
 
+If the map is displaying data as a density map of individual points, this will return an array containing the values of points within the radius of the specified point. If no points are nearby, it will return an empty array.
 
-getWayForWayId
+h3. getWayForWayId(wayId)
+returns {id: , nds: [], tags: {} }
+
+Given the identifier of a way, this will return the full information for that way. This closely follows the OpenStreetMap XML format, with the nds array specifying nodes within the main list, and tags containing the key/value pairs holding information about the way. This can be useful if you want to pull common tags like 'name' for a node that the user is mousing over.
 
 
 getWaysContainingLatLon 
