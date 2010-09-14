@@ -12,6 +12,8 @@ These are the functions you can call on an OpenHeatMap object from Javascript wi
 
 <a href="#getValueForWayId">getValueForWayId(wayId)</a>
 
+<a href="#getValueHeaders">getValueHeaders()</a>
+
 <a href="#getValuePointsNearLatLon">getValuePointsNearLatLon(latitude, longitude, radius=0)</a>
 
 <a href="#getWayForWayId">getWayForWayId(wayId)</a>
@@ -84,6 +86,10 @@ returns Number | null
 
 If the map is displaying data specifying values for individual areas, then this function will return the value associated with a particular area. The input ID is typically received from an event callback telling you which ways the user is mousing over. If the map is animated then the value will be from the current frame being displayed. If no value is set, then null will be returned.
 
+h3. <a name="getValueHeaders"></a>getValueHeaders()
+returns ["header_name", ...]
+
+Returns a list of the column names of the currently loaded data, as an array of strings. This can be useful if you want to figure out what data to display as the user mouses over an area, by understanding how the underlying data values were input (eg by state or county).
 
 h3. <a name="getValuePointsNearLatLon"></a>getValuePointsNearLatLon(latitude, longitude, radius=0)
 returns [{value: }, ...]
