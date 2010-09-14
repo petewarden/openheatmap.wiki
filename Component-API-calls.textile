@@ -4,6 +4,8 @@ These are the functions you can call on an OpenHeatMap object from Javascript wi
 
 <a href="#addPopup">addPopup(latitude, longitude, html)</a>
 
+<a href="#bind">bind(eventName, functionName)</a>
+
 <a href="#getAllInlays">getAllInlays()</a> 
 
 <a href="#getLatLonViewingArea">getLatLonViewingArea()</a> 
@@ -34,8 +36,6 @@ These are the functions you can call on an OpenHeatMap object from Javascript wi
 
 <a href="#setColorGradient">setColorGradient(gradient: [])</a>
 
-<a href="#setEventHandler">setEventHandler(eventName, functionName)</a>
-
 <a href="#setGradientValueRange">setGradientValueRange(minimum, maximum)</a>
 
 <a href="#setLatLonViewingArea">setLatLonViewingArea(topLat, leftLon, bottomLat, rightLon)</a>
@@ -62,6 +62,10 @@ h3. <a name="addPopup"></a>addPopup(latitude, longitude, html)
 
 Creates a popup at the specified location on the map, containing the styled text you specify in the html parameter. This popup will not move when the user pans or zooms, so you should call <a href="#removeAllPopups">removeAllPopups()</a> when you detect these user events if you've created any popups.
 
+
+h3. <a name="bind"></a>bind(eventName, functionName)
+
+Tells the component to call the user-supplied function whenever the specified event occurs. The second argument should be a *string* not a direct reference to a function, to keep compatibility with the Flash version of the renderer. For a full description of the possible events see [[Events list]]. For example, you could call setEventHandler('onerror', 'myOnErrorFunction');
 
 h3. <a name="getAllInlays"></a>getAllInlays() 
 returns [{ left_x:, top_y:, right_x:, bottom_y, top_lat: , left_lon: , bottom_lat: , right_lon: }, ...]
@@ -140,11 +144,6 @@ Deletes all the current polygons and lines from the map. You'll usually call thi
 h3. <a name="setColorGradient"></a>setColorGradient(gradient: [])
 
 Sets the color scale used to display the values on the map. It's specified as a variable length array of color strings, eg setColorGradient(['#000000', '#FFFFFF']); will create a black-to-white gradient. To control 
-
-
-h3. <a name="setEventHandler"></a>setEventHandler(eventName, functionName)
-
-Tells the component to call the user-supplied function whenever the specified event occurs. The second argument should be a *string* not a direct reference to a function. For a full description of the possible events see [[Events list]]. For example, you could call setEventHandler('onerror', 'myOnErrorFunction');
 
 
 h3. <a name="setGradientValueRange"></a>setGradientValueRange(minimum, maximum)
