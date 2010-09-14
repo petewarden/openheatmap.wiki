@@ -57,3 +57,8 @@ It is possible to make API calls without authorization, but by default the limit
 "http://apiwiki.twitter.com/Rate-limiting":http://apiwiki.twitter.com/Rate-limiting
 
 I can get IP addresses white-listed to bump that up to 20,000 per hour, but since I'm running a cluster of servers behind a load balancer, and the IP white-listing process can take several days, that isn't very practical when I need to start up new servers on short notice.
+
+h3. <a name="how_to_animate"></a>How do I create an animated map?
+
+If you name a column in your spreadsheet 'time', OpenHeatMap will use that to build an animation. For example:
+<img src="http://static.openheatmap.com/images/excelscreenshot0.png">
