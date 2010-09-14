@@ -26,6 +26,8 @@ It depends on "Jquery":http://jquery.com/ and you'll need to also include the Op
 
 There are more advanced examples at "http://openheatmap.com/examples/us_unemployment_county/":http://openheatmap.com/examples/us_unemployment_county/ and "http://openheatmap.com/examples/world_bank_data/":http://openheatmap.com/examples/world_bank_data/
 
+h3. <a name="crossdomain"></a>Cross-domain
+
 Because the rendering code is held on the openheatmap.com server, you will need to grant cross-domain access if you want to allow it to read the CSV files from your own server. Here's the contents of a crossdomain.xml file to enable that, you'll need to save it in the root folder of your webserver:
 
 <i><b>&lt;?xml version="1.0"?&gt;
