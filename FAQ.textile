@@ -82,6 +82,6 @@ These starting and ending threshold define the range of values you can actually 
 
 h3. <a name="how_flashblock"></a>How can I get OpenHeatMap working with Flashblock?
 
-If you're running on Safari or Chrome you can use the HTML5/Canvas version of the renderer instead of Flash, by appending '&prefer=canvas' to the end of most of the URLs, or it will automatically fall back to Canvas if Flash is not installed. Unfortunately there's "a bug with Firefox when loading large XML files through JQuery":https://bugzilla.mozilla.org/show_bug.cgi?id=579656 that prevents a lot of maps rendering in Mozilla-based browsers.
+If you're running on Safari or Chrome you can use the HTML5/Canvas version of the renderer instead of Flash, by appending '&prefer=canvas' to the end of most of the URLs, or it will automatically fall back to Canvas if Flash is not installed. Unfortunately there's "a bug with Firefox when loading large XML files through JQuery":https://bugzilla.mozilla.org/show_bug.cgi?id=579656 that prevents a lot of maps rendering in HTML5 with Mozilla-based browsers.
 
 If you want to whitelist just the domains that OpenHeatMap runs Flash from in your blocking add-in, you should be able to add openheatmap.com and static.openheatmap.com.s3.amazonaws.com
