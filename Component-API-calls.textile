@@ -46,15 +46,19 @@ This function is identical to loadValuesFromCSVString() except that it loads the
 
 h3. loadWaysFromFile(url)
 
+Loads the polygons and lines that define the map. The file should be in the OpenStreetMap XML format, and if you want to color the different areas using values from the data you'll need to include key/value pairs in the tags that correspond to location headers in the data. For example if you create an OSM XML file containing the areas covered by each US zip code, and you have a CSV file with 'zipcode' as one of the columns, then your ways will need <tag k="zipcode" v="XXXXX"/> to identify them.
 
-removeAllInlays
+h3. removeAllInlays()
 
+Gets rid of all the inlays in the current map. You should call this to reset the map if you're switching over to a completely new view, to remove any inlays left over from the previous one.
 
-removeAllWays
+h3. removeAllWays()
 
+Deletes all the current polygons and lines from the map. You'll usually call this before you load a new set of ways into an existing map.
 
-setColorGradient
+h3. setColorGradient(gradient: [])
 
+Sets the color scale used to display the values on the map. It's specified as a variable length array of color strings, eg setColorGradient(['#000000', '#FFFFFF']); will create a black-to-white gradient.
 
 setEventHandler
 
