@@ -6,7 +6,7 @@
 
 h3. <a name="what_is_openheatmap"></a>What is OpenHeatMap?
 
-OpenHeatMap makes it easy for non-specialists to create maps communicating information. It transforms data from a traditional data source such as a spreadsheet into an interactive animated view of a particular area. You can then share that map online, a bit like YouTube for geographic visualizations.
+OpenHeatMap is a service designed to make it easy for non-specialists to create maps communicating information. It transforms data from a traditional data source such as a spreadsheet into an interactive animated view of a particular area. You can then share that map online, a bit like YouTube for geographic visualizations.
 
 h3. <a name="who_is_responsible_for_it"></a>Who is responsible for it?
 
