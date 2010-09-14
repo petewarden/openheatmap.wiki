@@ -9,6 +9,7 @@
 <a href="#why_not_choropleth">Why call it OpenHeatMap when it generates choropleths?</a>
 <a href="#why_twitter_oauth">Why does the example need authorization for Twitter? You can download my followers without authorization.</a>
 <a href="#how_to_animate">How do I create an animated map?</a>
+<a href="#how_color_key">How do the color key settings work?</a>
 
 h3. <a name="what_is_openheatmap"></a>What is OpenHeatMap?
 
@@ -66,3 +67,13 @@ If you name a column in your spreadsheet 'time', OpenHeatMap will use that to bu
 This will create an animation containing two frames, 2008 and 2009, since those are the values in the time column. Every unique value in the time column will create a new frame, and will only display the values from the spreadsheet that are tagged with that time.
 
 The time column can contain any string of characters, but will be arranged in dictionary order, so "August 2009" will actually appear *before* "July 2009". To work around this, you should specify dates as "year number"-"month number"-"day number", eg 2010-3-18. This will ensure that the frames appear in the correct order. I'm aware this is a bit clunky, and is high on my list to improve.
+
+h3. <a name="how_color_key"></a>How do the color key settings work?
+
+When you're creating a map you can control both the colors used to display the values, and how each value is converted into a color. The first three color boxes let you control the start, middle and ending colors of the gradient.. For example if you set the start to white, the middle to grey and the end was black, you'd get a smooth gradient where low values in your data were drawn as white, and high values were drawn black, with mid-range values in various shades of gray. The fourth color box lets you control the color of the oceans and other background areas like the title.
+
+The two numbers below the gradient boxes let you control which colors are chosen for values in the data. The first number is the starting threshold, and means that any lower values in the data get drawn as the first color in the gradient. For example, with a white-to-black gradient and a starting threshold of 10, rows with values less than 10 would all be drawn as white.
+
+The second number is the ending threshold, and marks the upper limit above which all values will be drawn as the ending color of the gradient. With the same white-to-black gradient and an ending threshold of 20, all rows with values more than 20 would be drawn as black.
+
+These starting and ending threshold define the range of values you can actually see in your map. Using the previous settings, all the rows with values between 10 and 20 would show up as different shades of gray. OpenHeatMap will choose a default range that most of your values will fall into, but if you want to highlight certain aspects of your data it can be helpful to edit these defaults. For example if you had unemployment data and wanted to focus on very high unemployment areas, you could set the starting threshold to 20 and the end to 40 to show the worst-hit locations.
