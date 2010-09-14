@@ -2,18 +2,18 @@ To create an OpenHeatMap from your spreadsheet data, you need to save it out as 
 
 1 - Go to 'Save As' in the main menu, and choose 'Other Formats':
 
-!http://openheatmap.com/images/saveshot0.png!
+!http://static.openheatmap.com/images/saveshot0.png!
 
 2- In the dialog that appears, pick a name for your file and make a note of which folder you're saving to. You'll need to navigate back to that folder when you're ready to upload the data. Choose 'CSV (Comma delimited)' from the 'Save as type' drop-down:
 
-!http://openheatmap.com/images/saveshot1.png!
+!http://static.openheatmap.com/images/saveshot1.png!
 
 3- Click 'Yes' on the warning about saving only the active sheet
 
-!http://openheatmap.com/images/saveshot2.png!
+!http://static.openheatmap.com/images/saveshot2.png!
 
 4- Also choose 'Yes' on the features warning
 
-!http://openheatmap.com/images/saveshot3.png!
+!http://static.openheatmap.com/images/saveshot3.png!
 
 You should now have a CSV file on your hard drive, ready to upload to OpenHeatMap. For that step, see [[How to upload your data to OpenHeatMap]]
