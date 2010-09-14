@@ -60,8 +60,9 @@ h3. setColorGradient(gradient: [])
 
 Sets the color scale used to display the values on the map. It's specified as a variable length array of color strings, eg setColorGradient(['#000000', '#FFFFFF']); will create a black-to-white gradient.
 
-setEventHandler
+h3. setEventHandler(eventName, functionName)
 
+Tells the component to call the user-supplied function whenever the specified event occurs. For a full description of the possible events see [[Events list]]
 
 setGradientValueRange
 
