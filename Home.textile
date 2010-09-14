@@ -1,4 +1,4 @@
-<img src="http://static.openheatmap.com/images/logo.png"/>
+h1. <img src="http://static.openheatmap.com/images/logo.png"/> <a href="http://openheatmap.com">OpenHeatMap</a>
 
 h2. OpenHeatMap Documentation
 
