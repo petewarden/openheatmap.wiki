@@ -2,6 +2,8 @@ These are the functions you can call on an OpenHeatMap object from Javascript wi
 
 <a href="#addInlay">addInlay(leftX, topY, rightX, bottomY, topLat, leftLon, bottomLat, rightLon)</a>
 
+<a href="#addPopup">addPopup(latitude, longitude, html)</a>
+
 <a href="#getAllInlays">getAllInlays()</a> 
 
 <a href="#getLatLonViewingArea">getLatLonViewingArea()</a> 
@@ -23,6 +25,8 @@ These are the functions you can call on an OpenHeatMap object from Javascript wi
 <a href="#loadWaysFromFile">loadWaysFromFile(url)</a>
 
 <a href="#removeAllInlays">removeAllInlays()</a>
+
+<a href="#removeAllPopups">removeAllPopups()</a>
 
 <a href="#removeAllWays">removeAllWays()</a>
 
@@ -50,6 +54,11 @@ These are the functions you can call on an OpenHeatMap object from Javascript wi
 h3. <a name="addInlay"></a>addInlay(leftX, topY, rightX, bottomY, topLat, leftLon, bottomLat, rightLon)
 
 Creates an inlay that renders an area of the map over the top of the main view. This is typically used to display places like Alaska or Hawaii on a map of the US, but is also useful for showing details like a zoomed-in view of a city center on a regional map. One pitfall to beware of is that the first four values are coordinates in screen pixels for the area where the inlay should appear in the current view, so you should only call this directly after setting the initial viewing area, before the user has had a chance to zoom and pan.
+
+
+h3. <a name="addPopup"></a>addPopup(latitude, longitude, html)
+
+Creates a popup at the specified location on the map, containing the styled text you specify in the html parameter. This popup will not move when the user pans or zooms, so you should call <a href="#removeAllPopups">removeAllPopups()</a> when you detect these user events if you've created any popups.
 
 
 h3. <a name="getAllInlays"></a>getAllInlays() 
@@ -113,6 +122,9 @@ h3. <a name="removeAllInlays"></a>removeAllInlays()
 
 Gets rid of all the inlays in the current map. You should call this to reset the map if you're switching over to a completely new view, to remove any inlays left over from the previous one.
 
+h3. <a name="removeAllPopups"></a>removeAllPopups()
+
+Gets rid of all the popups on the current map.
 
 h3. <a name="removeAllWays"></a>removeAllWays()
 
