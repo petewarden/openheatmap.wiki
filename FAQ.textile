@@ -51,4 +51,4 @@ h3. <a name="why_not_choropleth"></a>Why call it OpenHeatMap when it generates c
 
 2 - It rhymes with OpenStreetMap
 
-3 - I can never remember how to spell choropleth
+3 - I can never remember how to spell cloro... churo... that word
