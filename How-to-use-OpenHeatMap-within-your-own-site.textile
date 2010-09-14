@@ -5,9 +5,9 @@ The OpenHeatMap component is designed to be easily be reused by web developers w
 &nbsp;&nbsp;var mapHeight = 600;
 &nbsp;&nbsp;$('#openheatmap_container').insertOpenHeatMap({
 &nbsp;&nbsp;&nbsp;&nbsp;width: mapWidth, 
-&nbsp;&nbsp;height:mapHeight
-&nbsp;&nbsp;});
-});
+&nbsp;&nbsp;&nbsp;&nbsp;height:mapHeight
+&nbsp;&nbsp;});});
+
 function onMapCreated() {
 &nbsp;&nbsp;var map = $.getOpenHeatMap();
 &nbsp;&nbsp;map.loadWaysFromFile('http://static.openheatmap.com/world_countries.osm');
