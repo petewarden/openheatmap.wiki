@@ -12,7 +12,7 @@ It was started by "Pete Warden":http://petewarden.typepad.com/ in March 2010 as 
 
 It was born from a drunken conversation with "Steve Coast":http://www.stevecoast.com/, and it reuses the OSM XML file format for its map data, but it doesn't share any code or data with the project. It's a separate effort because it has different goals and requirements. The most basic reason I can't use OSM data as the basis for my maps is that they're not closed polygons, they're collections of lines. This is perfect for drawing road maps and other descriptions of the geography, but it doesn't make it easy to fill large areas with color.
 
-<a name="can_i_use">h3. Can I use one of these maps on my site?
+h3. <a name="can_i_use">Can I use one of these maps on my site?</a>
 
 Sure! It's all open-source and available under the GPL, so you can explore the source code and examples to understand how to integrate it with your own data sources. In a nutshell, you'll probably want to decide what area you want to display, and then create either a static or dynamically generated CSV file to produce the data. You may also need to add a crossdomain.xml file giving access to static.openheatmap.com if you use the flash component hosted here.
 
