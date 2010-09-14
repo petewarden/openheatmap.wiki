@@ -7,6 +7,7 @@ h3. How to:
 
 h3. Reference:
 
+[[FAQ]]
 "What kind of locations does OpenHeatMap understand?":http://openheatmap.com/locationhelp.php
 "What options can you set on a map?":http://openheatmap.com/settingshelp.php
 [[What do the upload errors and warnings mean?]]
