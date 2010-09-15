@@ -1,16 +1,16 @@
 OpenHeatMap is packaged as a JQuery plugin designed to be easily be reused by web developers who want to display map data within their own sites. Here's the code to embed and populate your own heatmap:
 
 <i><b>$(document).ready(function() {
-&nbsp;&nbsp;$('#openheatmap_container').insertOpenHeatMap({
-&nbsp;&nbsp;&nbsp;&nbsp;width: 800, 
-&nbsp;&nbsp;&nbsp;&nbsp;height: 600
-&nbsp;&nbsp;});
+  $('#openheatmap_container').insertOpenHeatMap({
+    width: 800, 
+    height: 600
+  });
 });
 
 function onMapCreated() {
-&nbsp;&nbsp;var map = $.getOpenHeatMap();
-&nbsp;&nbsp;map.loadWaysFromFile('http://static.openheatmap.com/world_countries.osm');
-&nbsp;&nbsp;map.loadValuesFromFile('hello_data.csv');
+  var map = $.getOpenHeatMap();
+  map.loadWaysFromFile('http://static.openheatmap.com/world_countries.osm');
+  map.loadValuesFromFile('hello_data.csv');
 }</b></i>
 
 That will create a map of the world inside the HTML element with the id 'openheatmap_container' inside your page, with the data inside the hello_data.csv file displayed on top of the map. Here's what that CSV file could look like:
@@ -21,9 +21,7 @@ AUS,20
 CAN,30
 USA,40</b></i>
 
-You can see a minimal but complete example at "http://github.com/petewarden/openheatmap/tree/master/website/examples/hello_world/":http://github.com/petewarden/openheatmap/tree/master/website/examples/hello_world//
-
-There are more advanced examples at "http://github.com/petewarden/openheatmap/tree/master/website/examples/us_unemployment_county/":http://github.com/petewarden/openheatmap/tree/master/website/examples/us_unemployment_county/ and "http://github.com/petewarden/openheatmap/tree/master/website/examples/world_bank_data/":http://github.com/petewarden/openheatmap/tree/master/website/examples/world_bank_data/
+You can see the full source to a minimal but complete example at "http://github.com/petewarden/openheatmap/tree/master/examples/hello_world/":http://github.com/petewarden/openheatmap/tree/master/examples/hello_world/ and try it running live at "http://www.openheatmap.com/examples/hello_world/":http://www.openheatmap.com/examples/hello_world/
 
 The component depends on "Jquery":http://jquery.com/ and you'll need to also include the OpenHeatMap script from "http://static.openheatmap.com/openheatmap.js":http://static.openheatmap.com/openheatmap.js
 
@@ -31,12 +29,12 @@ h3. <a name="crossdomain"></a>Cross-domain
 
 Because the rendering code is held on the openheatmap.com server, you will need to grant cross-domain access if you want to allow it to read the CSV files from your own server. Here's the contents of a crossdomain.xml file to enable that, you'll need to save it in the root folder of your webserver:
 
-<i><b>&lt;?xml version="1.0"?&gt;
-&lt;!DOCTYPE cross-domain-policy SYSTEM "http://www.macromedia.com/xml/dtds/cross-domain-policy.dtd"&gt;
-&lt;cross-domain-policy&gt;
-&lt;allow-access-from domain="static.openheatmap.com" /&gt;
-&lt;allow-access-from domain="static.openheatmap.com.s3.amazonaws.com" /&gt;
-&lt;/cross-domain-policy&gt;</i></b>
+<i><b><?xml version="1.0"?>
+<!DOCTYPE cross-domain-policy SYSTEM "http://www.macromedia.com/xml/dtds/cross-domain-policy.dtd">
+<cross-domain-policy>
+<allow-access-from domain="static.openheatmap.com" />
+<allow-access-from domain="static.openheatmap.com.s3.amazonaws.com" />
+</cross-domain-policy></i></b>
 
 As an alternative, you can copy the "http://static.openheatmap.com/openheatmap.swf":http://static.openheatmap.com/openheatmap.swf file over to your local server, and supply your local URL as the optional fourth argument to <i><b>insertOpenHeatMapInto()</b></i>. If you take that route you won't get automatically get updates and bug fixes to the rendering component, and you may want to copy over the openheatmap.js file also to ensure everything you need is local.
 
