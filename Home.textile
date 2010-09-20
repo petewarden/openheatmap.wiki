@@ -3,7 +3,6 @@ h1. <img src="http://static.openheatmap.com/images/logo.png"/> <a href="http://o
 h3. How to:
 
 [[How to publish your Google spreadsheet on the web]]
-[[How to upload your data to OpenHeatMap]]
 [[How to use OpenHeatMap within your own site]]
 
 h3. Reference:
