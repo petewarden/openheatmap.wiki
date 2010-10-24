@@ -1,6 +1,6 @@
 OpenHeatMap supports mapping states and provinces for hundreds of countries around the world. To help you build your own maps showing these areas, here's example CSV files showing how to specify the names of the areas you want to draw. You can take these and add your own values, or just use them as a reference.
 
-Thanks to <a href="http://naturalearth.com/">NaturalEarth</a> for providing the raw material for these.
+Thanks to <a href="http://naturalearthdata.com/">NaturalEarth</a> for providing the raw material for these.
 
 <a href="http://static.openheatmap.com/csv_examples/provinces/afg_example.csv">Afghanistan</a><br/>
 <a href="http://static.openheatmap.com/csv_examples/provinces/ago_example.csv">Angola</a><br/>
