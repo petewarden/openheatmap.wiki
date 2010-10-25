@@ -23,7 +23,7 @@ USA,40</b></i>
 
 You can see the full source to a minimal but complete example at "http://github.com/petewarden/openheatmap/tree/master/examples/hello_world/":http://github.com/petewarden/openheatmap/tree/master/examples/hello_world/ and try it running live at "http://www.openheatmap.com/examples/hello_world/":http://www.openheatmap.com/examples/hello_world/
 
-The component depends on "Jquery":http://jquery.com/ and you'll need to also include the OpenHeatMap script from "http://static.openheatmap.com/openheatmap.js":http://static.openheatmap.com/openheatmap.js
+The component depends on "Jquery":http://jquery.com/ and you'll need to also include the OpenHeatMap script from "http://static.openheatmap.com/scripts/jquery.openheatmap.js":http://static.openheatmap.com/scripts/jquery.openheatmap.js
 
 h3. <a name="crossdomain"></a>Cross-domain
 
