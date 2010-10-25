@@ -27,7 +27,7 @@ The component depends on "Jquery":http://jquery.com/ and you'll need to also inc
 
 h3. <a name="crossdomain"></a>Cross-domain
 
-Because the rendering code is held on the openheatmap.com server, you will need to grant cross-domain access if you want to allow it to read the CSV files from your own server. Here's the contents of a crossdomain.xml file to enable that, you'll need to save it in the root folder of your webserver:
+Because the rendering code is held on the openheatmap.com server, you will need to grant cross-domain access if you want to allow it to read the CSV files from your own server. You can download mine from "http://www.openheatmap.com/crossdomain.xml":http://www.openheatmap.com/crossdomain.xml or here's the contents of a crossdomain.xml file to enable that, you'll need to save it in the root folder of your webserver:
 
 <i><b><?xml version="1.0"?>
 <!DOCTYPE cross-domain-policy SYSTEM "http://www.macromedia.com/xml/dtds/cross-domain-policy.dtd">
