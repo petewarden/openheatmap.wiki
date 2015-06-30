@@ -19,6 +19,7 @@ h3. How can I map my list of addresses?
 
 If you have a spreadsheet of street addresses, it's best to lay them out like this to help the service understand them:
 
+pre.
 @Location                                    | Value |@
 @2543 Graystone Place, Simi Valley, CA 93065 | 10    |@
 @2098 17th St, San Francisco, CA 94114       | 20    |@
@@ -30,6 +31,7 @@ h3. What if I don't have any values for my places?
 
 You should create a dummy column filled with 1's, and give it the header "Value". This will make the service use the same color and size for all the markers. Here's an example:
 
+pre.
 @Location        | Value |@
 @Los Angeles, CA | 1    |@
 @Boulder, CO     | 2    |@
