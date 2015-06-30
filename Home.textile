@@ -37,4 +37,34 @@ pre. | Location        | Value |
 | Boulder, CO     | 1     |
 ...
 
-h3. What if 
+h3. What if I just have ZIP codes?
+
+If you have ZIP codes, use the column header "Location" like the examples above, and make sure you have a "Value" column too:
+
+pre. | Location | Value |
++----------+-------+
+| 93065    | 10    |
+| 94114    | 20    |
+...
+
+h3. What if I have postal codes from outside the US?
+
+Use the column header "Location" like the examples above, but add the country name at the end. Not all country's post codes are supported, but generally the best form is to use something like <province name> <code>, <country>, even if that's not the usual local form.
+
+pre. | Location                        | Value |
++---------------------------------+-------+
+| South Australia 5343, Australia | 10    |
+| South Australia 5345, Australia | 20    |
+...
+
+h3. What does it mean if I see the error [Object][Object] when uploading?
+
+It means that the server is having some technical issues that the administrator needs to sort out, unfortunately. These often happen with particularly heavy traffic, so it can be worth checking in later too. I hope to have a more permanent fix for these problems going forward.
+
+h3. What's OpenHeatMap's size limit for files?
+
+There isn't a hard size limit, but once you get beyond a few thousand rows, the files get slower to upload and render, and the chance of the server timing out increases. If you have a very large file with tens of thousands of lines, I recommend seeing if you can summarize the data to help the service digest it. For example, if you have a lot of addresses try using a pivot table in Excel to summarize them by ZIP code or state. If you have latitude, longitude coordinates, round them to the nearest 1/10th of a degree and then create a row for each grid cell instead of one for every individual point.
+
+h3. How can I get more flexibility in the maps I create?
+
+OpenHeatMap is designed to be a simple, lightweight way of creating maps from spreadsheets, but if you're looking for more power and don't mind a bit more of a learning curve, I'm a big fan of the "free QGIS desktop application":http://www.qgis.org/en/site/.
