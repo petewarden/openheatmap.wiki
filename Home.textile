@@ -31,10 +31,10 @@ h3. What if I don't have any values for my places?
 
 You should create a dummy column filled with 1's, and give it the header "Value". This will make the service use the same color and size for all the markers. Here's an example:
 
-pre. |Location        | Value |
+pre. |Location       | Value |
 +----------------+------+
 |Los Angeles, CA | 1    |
-|Boulder, CO     | 2    |
+|Boulder, CO     | 1    |
 ...
 
 h3. What if 
