@@ -1,4 +1,4 @@
-table border=0 cellpadding=0 cellspacing=0 width=672 style='border-collapse:
+<table border=0 cellpadding=0 cellspacing=0 width=672 style='border-collapse:
  collapse;table-layout:fixed;width:504pt'>
  <col width=108 style='mso-width-source:userset;mso-width-alt:3949;width:81pt'>
  <col width=232 style='mso-width-source:userset;mso-width-alt:8484;width:174pt'>
