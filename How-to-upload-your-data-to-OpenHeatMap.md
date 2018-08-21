@@ -1,4 +1,4 @@
-Categories	Elements	US_Pct_or_Rate_2003	Healthy_People_2010_Target
+`Categories	Elements	US_Pct_or_Rate_2003	Healthy_People_2010_Target
 Birth Measures	Low Birth Wt. (<2500 g)	7.9	5
 Birth Measures	Very Low Birth Wt. (<1500 g)	1.4	0.9
 Birth Measures	Premature Births (<37 weeks)	12.3	7.6
@@ -21,3 +21,4 @@ Death Measures	Motor Vehicle Injuries	14.8	8
 Death Measures	Stroke	53	50
 Death Measures	Suicide	10.8	4.8
 Death Measures	Unintentional Injury	37.3	17.1
+`
